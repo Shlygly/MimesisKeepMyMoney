@@ -1,0 +1,10 @@
+{
+    "name": "KeepMyMoney",
+    "description": "Stop wasting money between shifts !",
+    "version_number": "0.1.0",
+    "website_url": "https://github.com/Shlygly/MimesisKeepMyMoney",
+    "dependencies": [
+        "LavaGang-MelonLoader-0.7.2",
+        "Shlygly-ItemsAPI-0.2.0"
+    ]
+}
