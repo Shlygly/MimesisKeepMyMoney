@@ -4,7 +4,7 @@ using ItemsAPI.Descriptors;
 using MelonLoader;
 using UnityEngine;
 
-[assembly: MelonInfo(typeof(KeepMyMoney.KeepMyMoney), "KeepMyMoney", "0.1.0", "Shlygly", null)]
+[assembly: MelonInfo(typeof(KeepMyMoney.KeepMyMoney), "KeepMyMoney", "0.1.1", "Shlygly", null)]
 [assembly: MelonGame("ReLUGames", "MIMESIS")]
 
 namespace KeepMyMoney
